@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Hello CrazySoul</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-page="home">
+  <!-- Background layers -->
+  <div class="bg" aria-hidden="true">
+    <div class="gradient-base"></div>
+    <div class="aurora"></div>
+    <div class="sunset-glow"></div>
+    <div class="noise"></div>
+  </div>
+
+  <!-- Hero wrapper (required by GSAP) -->
+  <main id="hero" class="hero" role="main" aria-labelledby="headline">
+    <!-- Ambient orbs -->
+    <div class="orbs" aria-hidden="true"></div>
+
+    <!-- Center interactive metaballs -->
+    <div class="center-stage" aria-hidden="false" aria-label="Interactive metaballs">
+      <svg class="metaballs" viewBox="0 0 600 360" preserveAspectRatio="xMidYMid meet">
+        <defs>
+          <filter id="goo">
+            <feGaussianBlur in="SourceGraphic" stdDeviation="12" result="blur"/>
+            <feColorMatrix in="blur" mode="matrix"
+              values="1 0 0 0 0
+                      0 1 0 0 0
+                      0 0 1 0 0
+                      0 0 0 24 -12" result="goo"/>
+            <feBlend in="SourceGraphic" in2="goo"/>
+          </filter>
+        </defs>
+        <g class="mb-group" filter="url(#goo)"></g>
+      </svg>
+      <button class="metaball-hit" aria-label="Open your messages"></button>
+    </div>
+
+    <!-- Constellation -->
+    <svg class="constellation" viewBox="0 0 600 400" aria-hidden="true">
+      <path class="constellation-path" d="M60,320 L150,260 L230,290 L320,210 L420,240 L520,160" />
+      <g class="stars">
+        <circle cx="60" cy="320" r="2"/>
+        <circle cx="150" cy="260" r="2"/>
+        <circle cx="230" cy="290" r="2"/>
+        <circle cx="320" cy="210" r="2"/>
+        <circle cx="420" cy="240" r="2"/>
+        <circle cx="520" cy="160" r="2"/>
+      </g>
+    </svg>
+
+    <!-- Soft silhouette -->
+    <svg class="silhouette" viewBox="0 0 100 100" aria-hidden="true">
+      <path d="M50 20 C55 10,70 10,70 25 C80 25,85 35,80 45 C80 70,65 80,50 80 C35 80,20 70,20 45 C15 35,20 25,30 25 C30 10,45 10,50 20 Z"/>
+    </svg>
+
+    <!-- Kitty image -->
+    <div class="kitty-wrap">
+      <img class="kitty" src="assets/hello-kitty.gif" alt="Hello Kitty Dancing" />
+    </div>
+
+    <!-- Headline and subline (single instance) -->
+    <div class="copy">
+      <h1 id="headline" data-text="Hello CrazySoul"></h1>
+      <div class="caret" aria-hidden="true"></div>
+      <h2 id="subline" data-text="This Is A Gift For You"></h2>
+      <p class="aftershock" data-text="Because you deserve a little magic every day."></p>
+      <p class="ink-reveal">I see your warmth, your wit, your wonder.</p>
+    </div>
+
+    <!-- Surprise button (visible navigation) -->
+    <div class="surprise-wrap">
+      <button class="surprise-btn" onclick="window.location.href='messages.html'">
+        🎁 Click for a Surprise
+      </button>
+    </div>
+
+    <!-- Coffee accent -->
+    <div class="accents" aria-hidden="true">
+      <div class="coffee" aria-label="Coffee with steam">
+        <svg viewBox="0 0 140 120" class="cup-svg" role="img">
+          <defs>
+            <linearGradient id="steamGrad" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="white" stop-opacity="0.9"/>
+              <stop offset="100%" stop-color="white" stop-opacity="0"/>
+            </linearGradient>
+            <linearGradient id="cupGrad" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#ffffff" stop-opacity="0.25"/>
+              <stop offset="100%" stop-color="#ffffff" stop-opacity="0.05"/>
+            </linearGradient>
+          </defs>
+          <g class="cup">
+            <rect x="20" y="50" rx="14" ry="14" width="80" height="50" />
+            <path d="M100,65 q30,0 25,20 q-5,18 -25,10" class="handle" />
+            <rect x="15" y="100" width="90" height="8" rx="4" class="saucer" />
+          </g>
+          <g class="steam-group">
+            <path class="steam s1" d="M45,40 q-6,-12 6,-20" />
+            <path class="steam s2" d="M60,40 q-6,-12 6,-20" />
+            <path class="steam s3" d="M75,40 q-6,-12 6,-20" />
+          </g>
+        </svg>
+      </div>
+    </div>
+  </main>
+
+  <!-- Paw trail -->
+  <div class="paws" aria-hidden="true">
+    <div class="paw"></div><div class="paw"></div><div class="paw"></div>
+    <div class="paw"></div><div class="paw"></div><div class="paw"></div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" crossorigin="anonymous"></script>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Your Notes — CrazySoul</title>
+
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-page="messages">
+  <!-- Background layers -->
+  <div class="bg" aria-hidden="true">
+    <div class="gradient-base"></div>
+    <div class="aurora"></div>
+    <div class="sunset-glow"></div>
+    <div class="noise"></div>
+  </div>
+
+  <main id="hero" class="hero" role="main" aria-label="Messages for you">
+    <div class="orbs" aria-hidden="true"></div>
+
+    <!-- Ambient constellation -->
+    <svg class="constellation" viewBox="0 0 600 400" aria-hidden="true">
+      <path class="constellation-path" d="M60,320 L150,260 L230,290 L320,210 L420,240 L520,160" />
+      <g class="stars">
+        <circle cx="60" cy="320" r="2"/>
+        <circle cx="150" cy="260" r="2"/>
+        <circle cx="230" cy="290" r="2"/>
+        <circle cx="320" cy="210" r="2"/>
+        <circle cx="420" cy="240" r="2"/>
+        <circle cx="520" cy="160" r="2"/>
+      </g>
+    </svg>
+
+    <!-- Soft silhouette -->
+    <svg class="silhouette" viewBox="0 0 100 100" aria-hidden="true">
+      <path d="M50 20 C55 10,70 10,70 25 C80 25,85 35,80 45 C80 70,65 80,50 80 C35 80,20 70,20 45 C15 35,20 25,30 25 C30 10,45 10,50 20 Z"/>
+    </svg>
+
+    <!-- Floating notes (wider, longer, personal) -->
+    <section class="notes" aria-label="Floating notes">
+      <article class="note note--wide" style="left: 6%; top: 12%;" data-depth="0.70">
+        <h3>Day one</h3>
+        <p>It still cracks me up that we met in a random Roblox lobby and somehow ended up on Discord like we’d known each other forever. I didn’t expect a quick “gg” to turn into a daily check‑in, but I’m really glad it did.</p>
+      </article>
+
+      <article class="note note--wide" style="left: 62%; top: 16%;" data-depth="0.95">
+        <h3>Late nights</h3>
+        <p>Those late‑night obbys, speedruns, and chaotic game hops are a core memory at this point. Scuffed avatars, cursed screenshots, and that one map we swore we’d never touch again — peak comedy, every time.</p>
+      </article>
+
+      <article class="note note--wide" style="left: 14%; top: 42%;" data-depth="0.85">
+        <h3>Small things</h3>
+        <p>You have this way of making space feel lighter — a ping at the right time, a meme when the day’s heavy, a “you got this” that actually lands. It’s the small things you do that stack up into something big.</p>
+      </article>
+
+      <article class="note note--wide" style="left: 56%; top: 44%;" data-depth="0.60">
+        <h3>The real talks</h3>
+        <p>Thanks for the conversations that wander — the ones that start with a joke and end up actually helping. You never force advice, you just show up with patience and listen. That’s rare, and I value it a lot.</p>
+      </article>
+
+      <article class="note note--wide" style="left: 8%; top: 68%;" data-depth="0.90">
+        <h3>Roast and rescue</h3>
+        <p>You roast me just enough to keep me honest, then switch gears and hype me up exactly when I need it. That balance is your superpower — honest, kind, and always on my side.</p>
+      </article>
+
+      <article class="note note--wide" style="left: 66%; top: 66%;" data-depth="0.72">
+        <h3>Trust</h3>
+        <p>I don’t hand out the unfiltered version of me to many people, but you’ve earned it. I trust you — with the wins, the doubts, and the messy middle. Thank you for treating that with care.</p>
+      </article>
+
+      <article class="note note--wide" style="left: 34%; top: 26%;" data-depth="0.82">
+        <h3>Consistency</h3>
+        <p>Even when life gets busy, you keep the thread alive. A quick “yo,” a random link, a promise to queue a game later — it all adds up to a friendship that doesn’t fade just because the calendar is loud.</p>
+      </article>
+
+      <article class="note note--wide" style="left: 38%; top: 78%;" data-depth="0.65">
+        <h3>More to come</h3>
+        <p>Here’s to more games, more wins, more 3 a.m. nonsense, and more of the quiet stuff that actually matters. I’m grateful for you — then, now, and whatever’s next.</p>
+      </article>
+    </section>
+  </main>
+
+  <!-- Paw trail -->
+  <div class="paws" aria-hidden="true">
+    <div class="paw"></div><div class="paw"></div><div class="paw"></div>
+    <div class="paw"></div><div class="paw"></div><div class="paw"></div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" crossorigin="anonymous"></script>
+  <script src="script.js"></script>
+</body>
+</html>
